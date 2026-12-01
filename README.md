@@ -76,7 +76,7 @@ cnn-dailymail-text-mining/
 
 ## Project Status
 
-Currently, the project is in the data preparation phase. Dataset inspection has been completed, and classification label validation is underway.
+Dataset inspection and label validation have been completed. Data splitting is the next step.
 
 ---
 
