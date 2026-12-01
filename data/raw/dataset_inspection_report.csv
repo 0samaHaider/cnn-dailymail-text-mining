@@ -1,0 +1,15 @@
+Information,Result
+Dataset,abisee/cnn_dailymail
+Dataset version,3.0.0
+Train records,"287,113"
+Validation records,"13,368"
+Test records,"11,490"
+Total records,"311,971"
+Missing articles (train),0
+Missing highlights (train),0
+Duplicate ids (train),0
+Duplicate articles (train),3108
+"Average article length (words, train)",691.9
+"Median article length (words, train)",632.0
+"Average summary length (words, train)",51.6
+"Median summary length (words, train)",48.0
