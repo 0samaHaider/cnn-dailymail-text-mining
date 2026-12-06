@@ -16,7 +16,7 @@ The project compares traditional machine learning approaches with pretrained Tra
 | Task | Baseline | Alternative |
 |---|---|---|
 | Text Classification | TF-IDF + Logistic Regression | BERT / DistilBERT |
-| Text Summarization | Lead-3 | BART |
+| Text Summarization | Lead-3 | TextRank, BART |
 
 ## Dataset
 
@@ -52,7 +52,7 @@ cnn-dailymail-text-mining/
 │   ├── 05_classification_preprocessing.ipynb
 │   ├── 06_classification_bert.ipynb
 │   ├── 07_summarization_lead3.ipynb
-│   └── 08_summarization_bart.ipynb
+│   └── 08_summarization_textrank.ipynb
 │
 ├── src/
 ├── results/
@@ -62,6 +62,14 @@ cnn-dailymail-text-mining/
 ├── requirements.txt
 └── README.md
 ```
+
+Lead-3 and TextRank predictions and ROUGE-1, ROUGE-2 and ROUGE-L metrics are saved in `results/summarization/`:
+
+- `lead3_predictions.csv`
+- `lead3_metrics.csv`
+- `textrank_predictions.csv`
+- `textrank_metrics.csv`
+
 
 ## Technologies
 
@@ -76,7 +84,7 @@ cnn-dailymail-text-mining/
 
 ## Project Status
 
-Dataset inspection and label validation have been completed. Data splitting is the next step.
+Lead-3 and TextRank summarization have been evaluated on all 11,490 examples in the official CNN/DailyMail test split.
 
 ---
 
