@@ -1,0 +1,2 @@
+model,split,n_examples,rouge1,rouge2,rougeL
+TextRank,test_shared_with_bart,1000,0.3281826552794386,0.12189088804718426,0.21095387766081738

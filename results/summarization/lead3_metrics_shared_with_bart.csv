@@ -1,0 +1,2 @@
+model,split,n_examples,rouge1,rouge2,rougeL
+Lead-3,test_shared_with_bart,1000,0.3967574609588404,0.17215288488548727,0.24585413984297935
