@@ -1,0 +1,4 @@
+model,minutes,n_articles,minutes_per_1000_articles
+Lead-3,0.12,11490,0.010444
+TextRank,0.56,11490,0.048738
+BART,136.249,1000,136.249
