@@ -1,0 +1,5 @@
+model,mean_words,median_words,mean_compression_ratio
+Reference (human),54.589,51.0,0.099736
+Lead-3,76.709,77.0,0.14488
+TextRank,90.6,88.5,0.164612
+BART,64.564,60.0,0.119223
